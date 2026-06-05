@@ -574,8 +574,8 @@ body {
 .subscribe-box{
     display:flex;
     margin-top:20px;
-    background:rgba(255,255,255,.05);
-    border:1px solid rgba(255,255,255,.1);
+    background:rgba(229, 223, 223, 0.05);
+    border:1px solid rgba(239, 242, 243, 0.1);
     border-radius:50px;
     overflow:hidden;
 }
